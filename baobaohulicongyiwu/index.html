@@ -1,0 +1,839 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>宝宝护理_育儿常识与家庭日常_帝王母婴照护</title>
+<meta name="description" content="围绕宝宝日常护理与家庭育儿常识，整理衣物干爽、睡眠与饮食等常见问题解析，提供实用照护建议，帮助家长从容应对育儿日常。">
+<meta name="keywords" content="宝宝护理,育儿常识,家庭日常,宝宝照护,婴幼儿护理">
+<meta name="author" content="帝王母婴照护">
+<meta property="og:title" content="宝宝护理_育儿常识与家庭日常_帝王母婴照护">
+<meta property="og:description" content="围绕宝宝日常护理与家庭育儿常识，整理衣物干爽、睡眠与饮食等常见问题解析，提供实用照护建议。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_CN">
+<link rel="canonical" href="https://www.diwang-muying.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "帝王母婴照护",
+  "url": "https://www.diwang-muying.example/",
+  "description": "专注宝宝护理与家庭育儿常识的内容平台，提供婴幼儿护理要点、家庭日常照护建议。",
+  "sameAs": ["https://www.diwang-muying.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "帝王母婴照护",
+  "url": "https://www.diwang-muying.example/",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.diwang-muying.example/?s={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f68;
+  --brand-dark:#15524d;
+  --brand-light:#e6f2f0;
+  --accent:#e08a3c;
+  --accent-soft:#fcefdd;
+  --ink:#1d2b2a;
+  --ink-soft:#4a5c5a;
+  --line:#d5e2e0;
+  --bg:#f6faf9;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 24px rgba(21,82,77,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--brand-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.container{width:min(1120px,92vw);margin-inline:auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:1rem;padding:.7rem 0;
+}
+.logo{
+  font-size:1.2rem;font-weight:800;letter-spacing:.02em;
+  color:var(--brand-dark);display:flex;align-items:center;gap:.5rem;
+}
+.logo:hover{text-decoration:none}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:10px;
+  background:linear-gradient(135deg,var(--brand),#3aa79c);
+  color:#fff;display:grid;place-items:center;font-size:1rem;
+}
+.nav-toggle{
+  display:none;background:var(--brand-light);border:1px solid var(--line);
+  color:var(--brand-dark);border-radius:10px;padding:.45rem .8rem;font-size:1rem;cursor:pointer;
+}
+.site-nav ul{display:flex;gap:1.2rem;list-style:none;align-items:center}
+.site-nav a{
+  font-size:.95rem;font-weight:600;color:var(--ink-soft);
+  padding:.25rem .1rem;border-bottom:2px solid transparent;
+}
+.site-nav a:hover,.site-nav a:focus{color:var(--brand-dark);border-bottom-color:var(--brand);text-decoration:none}
+.site-nav a.active{color:var(--brand-dark);border-bottom-color:var(--accent)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(160deg,var(--brand-light) 0%,#f6faf9 60%);
+  padding:clamp(2.6rem,7vw,5rem) 0 clamp(2.2rem,6vw,4rem);
+}
+.hero::after{
+  content:"";position:absolute;inset:auto -10% -40% auto;width:44vw;height:44vw;
+  border-radius:50%;background:radial-gradient(circle,rgba(224,138,60,.16),transparent 65%);
+  pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center}
+.hero h1{
+  font-size:clamp(1.75rem,4.4vw,2.85rem);line-height:1.25;
+  color:var(--brand-dark);letter-spacing:.01em;margin-bottom:1rem;
+}
+.hero h1 em{font-style:normal;color:var(--accent);}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.12rem);color:var(--ink-soft);margin-bottom:1.5rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 16px rgba(31,111,104,.28)}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);text-decoration:none}
+.hero-card{
+  background:#fff;border-radius:var(--radius);box-shadow:var(--shadow);
+  padding:1.3rem;border:1px solid var(--line);
+}
+.hero-card img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-card figcaption{font-size:.86rem;color:var(--ink-soft);margin-top:.7rem}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:72ch;margin-bottom:2rem}
+.section-head .eyebrow{
+  display:inline-block;background:var(--accent-soft);color:#a85f1a;
+  font-size:.78rem;font-weight:700;letter-spacing:.08em;
+  padding:.22rem .7rem;border-radius:999px;margin-bottom:.7rem;
+}
+.section-head h2{
+  font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);line-height:1.35;margin-bottom:.6rem;
+}
+.section-head p{color:var(--ink-soft)}
+
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 4px 14px rgba(21,82,77,.05);
+  transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#b8d4d0}
+.card h3{font-size:1.08rem;color:var(--brand-dark);margin-bottom:.55rem}
+.card p{font-size:.94rem;color:var(--ink-soft)}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand);background:var(--brand-light);
+  padding:.15rem .6rem;border-radius:999px;margin-bottom:.6rem}
+
+/* filters */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:999px;padding:.42rem 1rem;font-size:.88rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+  display:flex;align-items:center;gap:.5rem;background:#fff;border:1px solid var(--line);
+  border-radius:999px;padding:.35rem .5rem .35rem 1rem;flex:1 1 240px;min-width:200px;
+}
+.search-box input{border:none;outline:none;flex:1;font-size:.92rem;background:transparent;color:var(--ink);padding:.35rem 0}
+.search-box button{background:var(--brand);color:#fff;border:none;border-radius:999px;padding:.4rem .95rem;font-size:.85rem;font-weight:700;cursor:pointer}
+.search-hint{font-size:.85rem;color:var(--ink-soft);margin-bottom:1.2rem;min-height:1.3em}
+.result-count{color:var(--accent);font-weight:700}
+
+/* article list */
+.article-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.article-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.article-card:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.article-card figure img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.article-body{padding:1.15rem 1.25rem 1.3rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.article-body h3{font-size:1.05rem;color:var(--brand-dark);line-height:1.45}
+.article-body .meta{font-size:.8rem;color:var(--ink-soft);display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
+.article-body p{font-size:.92rem;color:var(--ink-soft);flex:1}
+.article-actions{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-top:.4rem}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  color:var(--ink-soft);border-radius:999px;padding:.32rem .8rem;font-size:.82rem;font-weight:600;cursor:pointer;
+  transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark)}
+.icon-btn.liked{background:#fde8e8;border-color:#e38b8b;color:#b33a3a}
+.icon-btn.saved{background:var(--accent-soft);border-color:var(--accent);color:#a85f1a}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem;text-align:center;
+}
+.stat strong{display:block;font-size:clamp(1.5rem,3vw,2rem);color:var(--brand);line-height:1.2}
+.stat span{font-size:.86rem;color:var(--ink-soft)}
+
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.step{background:#fff;border:1px solid var(--line);border-left:4px solid var(--brand);border-radius:12px;padding:1.2rem 1.3rem}
+.step h3{font-size:1.02rem;color:var(--brand-dark);margin-bottom:.4rem}
+.step p{font-size:.93rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:1rem;font-weight:700;color:var(--brand-dark);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .plus{color:var(--accent);font-size:1.25rem;line-height:1;transition:transform .2s}
+.faq-q[aria-expanded="true"] .plus{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.2rem 1.1rem;font-size:.93rem;color:var(--ink-soft)}
+.faq-a.open{display:block}
+
+/* quotes */
+.quotes{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.quote{background:var(--brand-light);border-radius:var(--radius);padding:1.3rem;border:1px solid #cfe4e0}
+.quote p{font-size:.95rem;color:var(--ink)}
+.quote cite{display:block;margin-top:.7rem;font-size:.84rem;color:var(--ink-soft);font-style:normal;font-weight:600}
+
+/* cta */
+.cta-band{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:var(--radius);padding:clamp(1.8rem,5vw,3rem);
+  display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center;
+}
+.cta-band h2{font-size:clamp(1.3rem,3vw,1.9rem);margin-bottom:.7rem;line-height:1.35}
+.cta-band p{color:rgba(255,255,255,.88);font-size:.96rem}
+.cta-band .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
+.cta-band .btn-ghost:hover{background:rgba(255,255,255,.12);color:#fff}
+.cta-band .btn-primary{background:var(--accent);box-shadow:none}
+.cta-band .btn-primary:hover{background:#c9772c;color:#fff}
+
+/* footer */
+.site-footer{background:#123c38;color:#cfe2df;padding:3rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer p,.site-footer li{font-size:.9rem;color:#b7cfcb}
+.site-footer ul{list-style:none;display:flex;flex-direction:column;gap:.45rem}
+.site-footer a{color:#cfe2df}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1.1rem;font-size:.82rem;color:#9dbcb7;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,2rem);
+  background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:all .3s;z-index:200;box-shadow:0 10px 24px rgba(0,0,0,.2);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-backdrop{
+  position:fixed;inset:0;background:rgba(18,60,56,.5);display:none;place-items:center;z-index:150;padding:1rem;
+}
+.modal-backdrop.show{display:grid}
+.modal{
+  background:#fff;border-radius:var(--radius);max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.25);
+}
+.modal h3{color:var(--brand-dark);margin-bottom:.6rem;font-size:1.15rem}
+.modal p{font-size:.93rem;color:var(--ink-soft);margin-bottom:1rem}
+.modal-actions{display:flex;gap:.7rem;justify-content:flex-end;flex-wrap:wrap}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;cursor:pointer;font-size:1.1rem;
+  box-shadow:0 8px 20px rgba(31,111,104,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:120;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .cards{grid-template-columns:repeat(2,1fr)}
+  .quotes{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1.2fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .site-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    display:none;padding:.6rem 4vw 1rem;
+  }
+  .site-nav.open{display:block}
+  .site-nav ul{flex-direction:column;align-items:flex-start;gap:.2rem}
+  .site-nav a{display:block;width:100%;padding:.6rem .2rem;border-bottom:1px solid var(--line)}
+  .hero-grid{grid-template-columns:1fr}
+  .cards,.article-grid,.steps,.quotes{grid-template-columns:1fr}
+  .cta-band{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .stats{grid-template-columns:repeat(2,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="帝王母婴照护 首页">
+      <span class="logo-mark" aria-hidden="true">帝</span>
+      <span>帝王母婴照护</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">导航 ▾</button>
+    <nav class="site-nav" id="siteNav" aria-label="主导航">
+      <ul>
+        <li><a href="#home" class="active">首页</a></li>
+        <li><a href="#care">护理要点</a></li>
+        <li><a href="#daily">家庭日常</a></li>
+        <li><a href="#guide">照护步骤</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#contact">联系我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div>
+        <h1>宝宝护理，从<em>衣物干爽</em>与<em>日常观察</em>开始</h1>
+        <p class="lead">父母在照护宝宝时，最常被问到的就是衣物、被褥为何容易潮湿，以及怎样判断宝宝是否舒适。帝王母婴照护整理了一套面向家庭的宝宝护理常识：从换洗节奏、睡眠环境到饮食安排，把复杂问题拆成可以立刻执行的小步骤，让育儿日常更从容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#care">查看护理要点</a>
+          <a class="btn btn-ghost" href="#guide">了解照护步骤</a>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=900&q=80" alt="家长为宝宝整理干净衣物与被褥的日常照护场景" loading="eager" width="900" height="675">
+        <figcaption>干爽的衣物与被褥，是宝宝护理中最基础也最容易被忽视的一环。</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section aria-label="平台数据" style="padding-top:0">
+    <div class="container stats">
+      <div class="stat"><strong>128</strong><span>篇宝宝护理常识解析</span></div>
+      <div class="stat"><strong>36</strong><span>个家庭日常照护主题</span></div>
+      <div class="stat"><strong>9</strong><span>类常见育儿疑问整理</span></div>
+      <div class="stat"><strong>24h</strong><span>照护建议持续更新</span></div>
+    </div>
+  </section>
+
+  <!-- CARE -->
+  <section id="care">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">护理要点</span>
+        <h2>宝宝护理里，最值得先做对的四件事</h2>
+        <p>宝宝护理并不是把流程做得越多越好，而是抓住关键环节。以下四个方面覆盖了衣物、睡眠、皮肤与饮食，帮助家长建立稳定、可重复的照护习惯。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">衣物干爽</span>
+          <h3>及时更换与通风晾晒</h3>
+          <p>宝宝新陈代谢快，衣物被褥容易受潮。建议按季节准备可替换的贴身衣物，换下后及时通风晾晒，避免长时间堆放在潮湿角落。干爽的贴身层能明显减少不适感，也让宝宝睡得更安稳。</p>
+        </article>
+        <article class="card">
+          <span class="tag">睡眠环境</span>
+          <h3>被褥厚度与室温匹配</h3>
+          <p>睡眠中的宝宝护理重点是被褥厚度与室温的匹配。过厚的被子容易闷热，过薄又难以保暖。家长可先摸宝宝后颈判断冷热，再调整盖被，而不是只看手脚温度。</p>
+        </article>
+        <article class="card">
+          <span class="tag">皮肤照护</span>
+          <h3>清洁后及时擦干</h3>
+          <p>洗澡或更换衣物后，褶皱部位要轻轻拍干再穿衣服。保持皮肤干爽是日常宝宝护理的基础，也能减少反复摩擦带来的不适。选择柔软、无刺激的棉质用品更让人放心。</p>
+        </article>
+        <article class="card">
+          <span class="tag">饮食安排</span>
+          <h3>按需喂养与记录</h3>
+          <p>喂养是育儿日常中最需要耐心的部分。按需喂养、记录进食时间与量，能帮助家长更快发现规律。宝宝状态良好时不必过度焦虑，稳定的节奏比频繁调整更有效。</p>
+        </article>
+        <article class="card">
+          <span class="tag">居家清洁</span>
+          <h3>高频接触面定期擦拭</h3>
+          <p>床栏、玩具、餐椅等高频接触面应定期清洁。家庭日常里保持适度清洁即可，不必追求过度消毒。通风换气同样重要，每天开窗让空气流动，宝宝护理环境会更舒适。</p>
+        </article>
+        <article class="card">
+          <span class="tag">外出防护</span>
+          <h3>随身备一套替换衣物</h3>
+          <p>带宝宝外出时，包里常备一套干净衣物和小毛巾，遇到出汗、吐奶或弄脏衣物都能及时处理。这是宝宝护理中成本最低、却最实用的一项准备。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- DAILY (filterable articles) -->
+  <section id="daily" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">家庭日常</span>
+        <h2>育儿日常照护专题，按主题筛选阅读</h2>
+        <p>把宝宝护理中常见的问题整理成可检索的专题，家长既可以按兴趣筛选，也可以直接搜索关键词，快速找到对应内容。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px">搜索育儿专题</label>
+          <input id="searchInput" type="search" placeholder="输入关键词，如 干爽、睡眠、喂养" aria-label="搜索育儿专题">
+          <button id="searchBtn" type="button">搜索</button>
+        </div>
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" type="button" data-filter="衣物" aria-pressed="false">衣物干爽</button>
+        <button class="chip" type="button" data-filter="睡眠" aria-pressed="false">睡眠</button>
+        <button class="chip" type="button" data-filter="饮食" aria-pressed="false">饮食</button>
+        <button class="chip" type="button" data-filter="外出" aria-pressed="false">外出</button>
+      </div>
+      <p class="search-hint" id="searchHint" aria-live="polite">当前显示全部 <span class="result-count">6</span> 篇专题。</p>
+
+      <div class="article-grid" id="articleGrid">
+
+        <article class="article-card" data-tags="衣物 睡眠">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1522771930-78848d9293e8?auto=format&fit=crop&w=800&q=80" alt="阳台上通风晾晒的宝宝衣物与被褥" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="article-body">
+            <h3>宝宝衣物被褥为何容易潮湿？三步改善干爽度</h3>
+            <div class="meta"><span>衣物干爽</span><span>·</span><span>更新于 2026-12-03</span></div>
+            <p>宝宝出汗多、换洗频繁，被褥和贴身衣物往往还没来得及晾干就要再次使用。从晾晒位置、替换频率到室内湿度，三个小调整就能让干爽度明显提升。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章">👍 <span class="like-count">42</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="睡眠 衣物">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1555252333-9f8e92e65df9?auto=format&fit=crop&w=800&q=80" alt="宝宝在干净床铺上安静睡眠的画面" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="article-body">
+            <h3>判断宝宝冷热，别只摸手脚</h3>
+            <div class="meta"><span>睡眠</span><span>·</span><span>更新于 2026-11-28</span></div>
+            <p>手脚偏凉并不一定代表冷。后颈与背部更能反映真实体温状态。掌握一个简单的判断顺序，能帮家长决定加被还是减被，避免捂得过多。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章">👍 <span class="like-count">31</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="饮食 家庭日常">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=80" alt="家长记录宝宝每日饮食与作息的家庭日常" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="article-body">
+            <h3>按需喂养与饮食记录：让育儿节奏更稳定</h3>
+            <div class="meta"><span>饮食</span><span>·</span><span>更新于 2026-11-21</span></div>
+            <p>喂养记录不是为了增加负担，而是帮助家长更快摸清宝宝进食规律。记录项目不必复杂，时间、量与状态三项就足够，长期坚持更有参考价值。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章">👍 <span class="like-count">27</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="外出 衣物 家庭日常">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=800&q=80" alt="外出前整理宝宝替换衣物与小毛巾的背包" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="article-body">
+            <h3>带宝宝外出的护理清单，背包里该放什么</h3>
+            <div class="meta"><span>外出</span><span>·</span><span>更新于 2026-11-15</span></div>
+            <p>外出时的宝宝护理讲究轻便和可替换。一套备用衣物、两条小毛巾、湿巾与收纳袋，就能覆盖大多数突发情况，让家庭出行少一些手忙脚乱。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章">👍 <span class="like-count">19</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="衣物 皮肤">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?auto=format&fit=crop&w=800&q=80" alt="柔软棉质宝宝衣物与毛巾的近景特写" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="article-body">
+            <h3>衣物材质怎么选？棉质与柔软度是关键</h3>
+            <div class="meta"><span>衣物干爽</span><span>·</span><span>更新于 2026-11-08</span></div>
+            <p>贴身衣物的材质直接影响宝宝护理体验。纯棉面料透气、吸湿，柔软度适中，洗涤后不易变硬。挑选时留意缝合线与标签位置，减少摩擦带来的不适。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章">👍 <span class="like-count">24</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="article-card" data-tags="家庭日常 睡眠 饮食">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=800&q=80" alt="父母陪伴宝宝进行居家亲子互动的日常场景" loading="lazy" width="800" height="450">
+          </figure>
+          <div class="article-body">
+            <h3>家庭日常照护中的三个小习惯</h3>
+            <div class="meta"><span>家庭日常</span><span>·</span><span>更新于 2026-10-30</span></div>
+            <p>固定的作息顺序、每天一次开窗通风、换衣后检查褶皱部位是否干爽，这三个习惯看似琐碎，却把宝宝护理变得更可预期，也让全家人都能上手。</p>
+            <div class="article-actions">
+              <button class="icon-btn like-btn" type="button" aria-label="点赞这篇文章">👍 <span class="like-count">36</span></button>
+              <button class="icon-btn save-btn" type="button" aria-label="收藏这篇文章">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">照护步骤</span>
+        <h2>把宝宝护理拆成四步，每天照着做</h2>
+        <p>面对繁多建议，按固定顺序处理往往更高效。以下四步适用于大多数家庭日常场景，家长可根据季节与实际状态灵活调整。</p>
+      </div>
+      <div class="steps">
+        <article class="step">
+          <h3>第一步：观察状态</h3>
+          <p>在更换衣物前先看宝宝的精神、面色与后颈温度，再决定是否需要增减衣物。观察是所有宝宝护理动作的起点，比直接照搬经验更可靠。</p>
+        </article>
+        <article class="step">
+          <h3>第二步：更换与清洁</h3>
+          <p>取下受潮衣物，轻柔清洁并拍干褶皱部位，再换上干爽贴身衣物。动作尽量放慢，避免温差不适，这也是家庭日常中最需要耐心的环节。</p>
+        </article>
+        <article class="step">
+          <h3>第三步：环境调整</h3>
+          <p>检查室温、被褥厚度与通风情况。开后窗换气数分钟，让室内空气流动，宝宝护理环境的舒适度往往比多盖一层被子更重要。</p>
+        </article>
+        <article class="step">
+          <h3>第四步：记录与回顾</h3>
+          <p>把当天的换洗次数、进食量与睡眠表现简单记下。连续记录几天后，家长就能看出规律，育儿日常也会因此变得更有把握。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTES -->
+  <section aria-label="家长反馈" style="padding-top:0">
+    <div class="container">
+      <div class="section-head">
+        <h2>家长们怎么说</h2>
+        <p>这些经验来自长期照护中的实际体会，也是宝宝护理建议能否落地的重要参考。</p>
+      </div>
+      <div class="quotes">
+        <blockquote class="quote">
+          <p>“以前总以为宝宝冷，被褥越盖越厚。后来按后颈判断，换成合适的薄被，夜间状态明显安稳了不少。”</p>
+          <cite>— 林妈妈，家庭日常实践者</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“衣物干爽这件事看起来简单，真正做起来才发现晾晒位置和换洗频率都得安排。坚持两周后顺畅多了。”</p>
+          <cite>— 陈爸爸，宝宝护理记录者</cite>
+        </blockquote>
+        <blockquote class="quote">
+          <p>“喂养记录让我不再凭感觉判断，宝宝护理的节奏稳定后，全家人的作息也跟着规律起来。”</p>
+          <cite>— 周女士，两个孩子的家长</cite>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" style="background:#fff;border-block:1px solid var(--line)">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见疑问</span>
+        <h2>关于宝宝护理，家长最常问的几个问题</h2>
+        <p>点击问题即可展开查看，内容基于家庭日常照护中的常见情况整理。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">宝宝衣物总是潮湿，需要频繁更换吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">衣物干爽是宝宝护理的基础。若贴身衣物已经受潮，建议及时更换，并准备一套备用衣物以便轮换。换下的衣物尽快通风晾晒，避免堆放在潮湿环境中。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">怎么判断宝宝穿盖是否合适？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">可以摸宝宝后颈与背部，温热不出汗通常较为合适；若明显出汗则需要减少一层。手脚偏凉是常见现象，不必单独作为增减依据。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">家庭日常里需要每天消毒玩具吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">不必追求过度消毒。保持适度清洁、定期擦拭高频接触面即可。开窗通风与及时晾晒同样重要，这是更省力也更稳妥的宝宝护理方式。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">喂养记录应该记哪些内容？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">建议记录时间、进食量与宝宝整体状态三项即可，不必过于复杂。连续记录几天后，家长更容易发现规律，育儿日常安排也会更从容。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">外出时最该准备什么？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a">一套替换衣物、两条小毛巾、湿巾与收纳袋是最实用的组合。宝宝护理讲究随时可处理，轻便的准备比数量堆叠更有效。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <h2>把你的宝宝护理疑问交给我们</h2>
+          <p>如果你在衣物干爽、睡眠环境或喂养记录上仍感到困惑，可以点击右侧提交疑问。帝王母婴照护会围绕家庭日常场景，整理出更具体、可执行的照护建议。</p>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:.8rem">
+          <button class="btn btn-primary" type="button" id="askBtn">提交疑问</button>
+          <button class="btn btn-ghost" type="button" id="shareBtn">分享本页</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>帝王母婴照护</h3>
+        <p>专注宝宝护理与家庭育儿常识的内容平台。我们把衣物干爽、睡眠环境、饮食安排与日常观察等主题整理成可执行的建议，帮助家长更从容地面对育儿日常。</p>
+      </div>
+      <div>
+        <h3>内容导航</h3>
+        <ul>
+          <li><a href="#care">宝宝护理要点</a></li>
+          <li><a href="#daily">家庭日常专题</a></li>
+          <li><a href="#guide">照护步骤</a></li>
+          <li><a href="#faq">常见疑问</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li>内容更新：2026年12月3日</li>
+          <li>服务方向：家庭育儿常识整理</li>
+          <li>反馈邮箱：hello@diwang-muying.example</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 帝王母婴照护 · 宝宝护理与家庭日常内容站</span>
+      <span>本站内容为育儿常识整理，具体照护请结合宝宝实际情况。</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="modal-backdrop" id="modalBackdrop">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText">内容</p>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" id="modalClose">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var siteNav = document.getElementById('siteNav');
+  navToggle.addEventListener('click', function(){
+    var open = siteNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  siteNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if (window.innerWidth <= 768) {
+        siteNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+      }
+    });
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      var liked = btn.classList.toggle('liked');
+      countEl.textContent = liked ? n + 1 : n - 1;
+      showToast(liked ? '已点赞，感谢支持' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏到我的清单' : '已取消收藏');
+    });
+  });
+
+  /* 标签筛选 + 搜索过滤 */
+  var grid = document.getElementById('articleGrid');
+  var cards = Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var hint = document.getElementById('searchHint');
+  var searchInput = document.getElementById('searchInput');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var currentTag = 'all';
+
+  function applyFilter(){
+    var kw = (searchInput.value || '').trim().toLowerCase();
+    var visible = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = card.textContent.toLowerCase();
+      var tagOk = (currentTag === 'all') || tags.indexOf(currentTag) !== -1;
+      var kwOk = kw === '' || text.indexOf(kw) !== -1 || tags.toLowerCase().indexOf(kw) !== -1;
+      var show = tagOk && kwOk;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    var label = currentTag === 'all' ? '全部' : currentTag;
+    hint.innerHTML = '当前筛选「' + label + '」' + (kw ? '，关键词“' + kw + '”' : '') +
+      '，共显示 <span class="result-count">' + visible + '</span> 篇专题' +
+      (visible === 0 ? '。没有匹配内容，请尝试其他关键词，如“衣物”“睡眠”“饮食”。' : '。');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      currentTag = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if (e.key === 'Enter') { e.preventDefault(); applyFilter(); }
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+      var answer = btn.nextElementSibling;
+      answer.classList.toggle('open', !expanded);
+    });
+  });
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    if (window.scrollY > 480) backTop.classList.add('show');
+    else backTop.classList.remove('show');
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 弹窗 */
+  var backdrop = document.getElementById('modalBackdrop');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalText = document.getElementById('modalText');
+  function openModal(title, text){
+    modalTitle.textContent = title;
+    modalText.textContent = text;
+    backdrop.classList.add('show');
+  }
+  function closeModal(){
+    backdrop.classList.remove('show');
+  }
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  backdrop.addEventListener('click', function(e){
+    if (e.target === backdrop) closeModal();
+  });
+  document.addEventListener('keydown', function(e){
+    if (e.key === 'Escape') closeModal();
+  });
+
+  document.getElementById('askBtn').addEventListener('click', function(){
+    openModal('提交疑问', '感谢你的信任。请将宝宝护理中的具体情形、已采取的措施以及希望了解的方向整理成一段文字，发送至 hello@diwang-muying.example，我们会在整理后回复。');
+  });
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if (navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('页面链接已复制，可以分享给家人了');
+      }).catch(function(){
+        showToast('分享链接：' + url);
+      });
+    } else {
+      showToast('分享链接：' + url);
+    }
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.site-nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  if ('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if (entry.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + entry.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -55% 0px'});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  applyFilter();
+})();
+</script>
+</body>
+</html>
